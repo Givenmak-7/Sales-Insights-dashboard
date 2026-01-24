@@ -89,8 +89,6 @@ These transactions disproportionately increase daily total sales.
 
 ---
 
-## 📬 Contact
-If you have feedback or questions about this project, feel free to reach out or open an issue.
 
 
 
